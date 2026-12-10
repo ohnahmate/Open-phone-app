@@ -1,1 +1,1 @@
-# **[Open](https://ohnahmate.github.io/Samsung-Diagnostic-Menu/)**
+# **[Open](https://ohnahmate.github.io/Open-phone-app/)**
